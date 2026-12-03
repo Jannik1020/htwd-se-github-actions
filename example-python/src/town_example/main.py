@@ -1,6 +1,6 @@
 from town_example.town import Town
 
-# run workflow
+# tests should work now
 def main():
     t = Town("Dresden", 556780)
     print(str(t))

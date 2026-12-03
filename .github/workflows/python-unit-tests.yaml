@@ -27,6 +27,10 @@ jobs:
       with:
         python-version: '3.x'
 
+    - name: Python version
+      working-directory: example-python
+      run: python3 --version
+
     # step 3 - install project
     - name: Install Python project
       working-directory: example-python
